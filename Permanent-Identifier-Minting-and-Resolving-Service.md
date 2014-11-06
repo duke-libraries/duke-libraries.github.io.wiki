@@ -4,27 +4,46 @@ A RESTful web service for minting permanent identifiers and resolving minted ide
 
 ### resolve
 
-Request: `GET /{id}` 
+Resolve the permanent identifier.
 
-Parameters: 
+`GET /{id}` 
 
-Response: 
+Parameters - None
+
+Responses
+
+- `302 Found` - Redirect to the target URL.
+- `404 Not Found` - Permanent ID does not exist.
 
 ### mint
 
-Request: `POST /mint`
+Request a new permanent identifier
 
-Parameters:
+`POST /mint`
 
-Response:
+Parameters
+
+?
+
+Responses
+
+- `201 Created` - Return permanent identifier URL
+- `403 Forbidden`
 
 ### refer
 
-Request: `PUT /{id}`
+Update the minted id referent (URL).
 
-Parameters:
+`PATCH /{id}`
+
+Parameters
 
 - `url`
 
-Response:
+Responses
+
+- `200 OK`
+- `403 Forbidden`
+
+`404 Not Found`
 
