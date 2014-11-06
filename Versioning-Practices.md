@@ -8,7 +8,7 @@ Version 1.0.0 shall be considered the initial release for production use.
 
 ## Post-release versions
 
-Subsequent to a numbered x.x.x release, `.post` should be appended to the version number in the [develop branch](#branching).
+Subsequent to a numbered x.x.x release, `.post` should be appended to the version number in the `develop` branch (see [[Branching-and-Tagging]]).
 
 ## Release candidate versions
 
