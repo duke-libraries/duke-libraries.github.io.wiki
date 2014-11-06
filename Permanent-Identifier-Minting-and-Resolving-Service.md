@@ -6,7 +6,9 @@ A RESTful web service for minting permanent identifiers and resolving minted ide
 
 Resolve the permanent identifier.
 
-`GET /{id}` 
+```
+GET /{id}
+```
 
 Parameters - None
 
@@ -19,31 +21,36 @@ Responses
 
 Request a new permanent identifier
 
-`POST /mint`
+```
+POST /mint
+```
 
 Parameters
 
-?
+- `refer_to` (optional)
 
 Responses
 
 - `201 Created` - Return permanent identifier URL
-- `403 Forbidden`
+- `400 Bad Request` - syntax error
+- `403 Forbidden` - operation not allowed
 
 ### refer
 
 Update the minted id referent (URL).
 
-`PATCH /{id}`
+```
+PATCH /{id}
+```
 
 Parameters
 
-- `url`
+- `refer_to` (required)
 
 Responses
 
-- `200 OK`
-- `403 Forbidden`
-
-`404 Not Found`
+- `200 OK` - success
+- `400 Bad Request` - syntax error
+- `403 Forbidden` - operation not allowed
+- `404 Not Found` - id not found
 
