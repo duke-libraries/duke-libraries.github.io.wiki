@@ -1,3 +1,5 @@
+See also: [Versioning-Practices].
+
 ## Branching
 
 We generally follow the model described at http://nvie.com/posts/a-successful-git-branching-model/.  In particular, this means:
