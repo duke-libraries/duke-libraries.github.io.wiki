@@ -27,7 +27,7 @@ POST /mint
 
 Parameters
 
-- `refer_to` (optional)
+- `refer_to` (required). The value may include a substitution string `__ID__` which will be replaced with the minted identifier.
 
 Responses
 
@@ -45,7 +45,7 @@ PATCH /{id}
 
 Parameters
 
-- `refer_to` (required)
+- `refer_to` (required). See note on the `refer_to` parameter of [mint](#mint).
 
 Responses
 
