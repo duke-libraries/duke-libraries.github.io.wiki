@@ -43,7 +43,7 @@ Example
 POST /mint?referent=http://example.com/foo/bar&resolve_to=http://example.com/__ID__
 ```
 
-### update
+### update (optional)
 
 Update the minted id referent (URL).
 
