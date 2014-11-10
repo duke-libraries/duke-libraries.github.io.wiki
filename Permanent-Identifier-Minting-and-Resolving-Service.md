@@ -27,7 +27,9 @@ POST /mint
 
 Parameters
 
-- `refer_to` (required). The value may include a substitution string `__ID__` which will be replaced with the minted identifier.
+- `referent` (optional). A string of information about the entity for which the id is to be minted. This might be database or system identifier, or a URL.
+
+- `resolve_to` (required). The URL to which the permanent id should resolve. The value may include a substitution string `__ID__` which will be replaced with the newly minted identifier.
 
 Responses
 
@@ -35,7 +37,13 @@ Responses
 - `400 Bad Request` - syntax error
 - `403 Forbidden` - operation not allowed
 
-### refer
+Example
+
+```
+POST /mint?referent=http://example.com/foo/bar&resolve_to=http://example.com/__ID__
+```
+
+### update
 
 Update the minted id referent (URL).
 
@@ -45,7 +53,7 @@ PATCH /{id}
 
 Parameters
 
-- `refer_to` (required). See note on the `refer_to` parameter of [mint](#mint).
+- `resolve_to` (required). See note on the `resolve_to` parameter of [mint](#mint).
 
 Responses
 
@@ -54,3 +62,8 @@ Responses
 - `403 Forbidden` - operation not allowed
 - `404 Not Found` - id not found
 
+Example
+
+```
+PATCH /abcdef?resolve_to=http://example.com/spam/eggs/
+```
