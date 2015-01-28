@@ -5,7 +5,7 @@
 ## Public UI (ddr-public) v1.0
 * February 11th, 2015
 * Initial public access interface
-* [Issues] FIXME
+* [Issues] (https://github.com/duke-libraries/ddr-public/milestones/v1.0)
 
 ## Staff UI (dul-hydra) v3.0
 * Released: September 24, 2014
