@@ -1,6 +1,8 @@
 ## Staff UI (dul-hydra) v3.1 
 * February 4th, 2015
 * [Issues](https://github.com/duke-libraries/dul-hydra/milestones/v3.1)
+* ARK Persistant Identifier integration
+* 
 
 ## Public UI (ddr-public) v1.0
 * February 11th, 2015
