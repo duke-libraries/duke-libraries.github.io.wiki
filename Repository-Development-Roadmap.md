@@ -1,3 +1,8 @@
+## Staff UI (dul-hydra) v3.3
+* Target: June 30, 2015
+* [Issues](https://github.com/duke-libraries/dul-hydra/milestones/v3.3)
+* Support for Simple Ingest Format
+
 ## Staff UI (dul-hydra) v3.2
 * Released: May 19, 2015
 * [Issues](https://github.com/duke-libraries/dul-hydra/milestones/v3.2)
