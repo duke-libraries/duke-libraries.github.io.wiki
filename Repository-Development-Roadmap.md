@@ -1,3 +1,9 @@
+## Staff UI (dul-hydra) v3.2
+* Released: May 19, 2015
+* [Issues](https://github.com/duke-libraries/dul-hydra/milestones/v3.2)
+* Behind the scenes change to handling of descriptive metadata in batch processing
+* Groundwork for role-based authorization
+
 ## Staff UI (dul-hydra) v3.1 
 * February 4th, 2015
 * [Issues](https://github.com/duke-libraries/dul-hydra/milestones/v3.1)
