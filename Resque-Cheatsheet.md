@@ -2,6 +2,11 @@ To view the id's and classes associated with each failed job:
 ```
  Resque::Failure.each { |id, item| puts "#{id} .. #{item['payload']['class']}" }; puts
 ```
+To limit to failed jobs of a particular class:
+```
+Resque::Failure.each(0, Resque::Failure.count, :failed, 'Ddr::Managers::DerivativesManager::DerivativeJob')
+ { |id, item| puts "#{id} .. #{item['payload']['class']}" }; puts
+```
 Failed job top-level keys:
 ```
 Resque::Failure.all.keys
