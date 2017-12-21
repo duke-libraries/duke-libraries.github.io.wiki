@@ -1,6 +1,6 @@
-To view the id's and classes associated with each failed job:
+To view the id's, classes, and arguments associated with each failed job:
 ```
- Resque::Failure.each { |id, item| puts "#{id} .. #{item['payload']['class']}" }; puts
+ Resque::Failure.each { |id, item| puts "#{id} .. #{item['payload']['class']} .. #{item['payload']['args']}" }; puts
 ```
 To limit to failed jobs of a particular class:
 ```
