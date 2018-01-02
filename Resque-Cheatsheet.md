@@ -4,8 +4,11 @@ To view the id's, classes, and arguments associated with each failed job:
 ```
 To limit to failed jobs of a particular class:
 ```
-Resque::Failure.each(0, Resque::Failure.count, :failed, 'Ddr::Managers::DerivativesManager::DerivativeJob')
- { |id, item| puts "#{id} .. #{item['payload']['class']}" }; puts
+Resque::Failure.each(0, Resque::Failure.count, :failed, 'Ddr::Managers::DerivativesManager::DerivativeJob') { |id, item| puts "#{id} .. #{item['payload']['class']} .. #{item['payload']['args']}" }; puts
+```
+Retry and remove failed jobs of a particular class:
+```
+Resque::Failure.each(0, Resque::Failure.count, :failed, 'Ddr::Managers::DerivativesManager::DerivativeJob') { |id, item| Resque::Failure.requeue(id); Resque::Failure.remove(id) }
 ```
 Failed job top-level keys:
 ```
