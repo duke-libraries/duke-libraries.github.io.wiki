@@ -9,3 +9,7 @@ FactoryBot.find_definitions
 FactoryBot.definition_file_paths = %w(spec/factories)
 FactoryBot.find_definitions
 ```
+This enables you to use FactoryBot factories in the rails console; e.g.,
+```
+ddrfile = FactoryBot.build(:ddr_file)
+```
