@@ -20,3 +20,8 @@ Failed job "payload" keys:
 Resque::Failure.all['payload'].keys
  => ["class", "args"] 
 ```
+
+Unregister workers:
+```
+Resque.workers.select { |w| w.hostname == “e59a53a18489” }.each { |w| w.unregister_worker }
+```
