@@ -2,6 +2,10 @@ To view the id's, classes, and arguments associated with each failed job:
 ```
  Resque::Failure.each { |id, item| puts "#{id} .. #{item['payload']['class']} .. #{item['payload']['args']}" }; puts
 ```
+To view the id's, classes, and arguments associated with each failed job (Resque 2.0.0 & ActiveJob):
+```
+Resque::Failure.each { |id, item| puts "#{id} .. #{item['payload']['args'].first['job_class']} .. #{item['payload']['args'].first['arguments']}" }; puts
+```
 To limit to failed jobs of a particular class:
 ```
 Resque::Failure.each(0, Resque::Failure.count, :failed, 'Ddr::Managers::DerivativesManager::DerivativeJob') { |id, item| puts "#{id} .. #{item['payload']['class']} .. #{item['payload']['args']}" }; puts
